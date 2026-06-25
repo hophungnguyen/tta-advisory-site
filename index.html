@@ -664,6 +664,138 @@
           display: grid;
         }
       }
+
+      /* ---- Animations ---- */
+      @keyframes fade-up {
+        from {
+          opacity: 0;
+          transform: translateY(22px);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+
+      @keyframes nav-drop {
+        from {
+          opacity: 0;
+          transform: translateY(-100%);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+
+      /* Hero entrance on load */
+      .site-header {
+        animation: nav-drop 0.7s cubic-bezier(0.22, 1, 0.36, 1) both;
+      }
+
+      .hero-copy > * {
+        animation: fade-up 0.8s cubic-bezier(0.22, 1, 0.36, 1) both;
+      }
+
+      .hero-copy .eyebrow {
+        animation-delay: 0.15s;
+      }
+      .hero-copy h1 {
+        animation-delay: 0.28s;
+      }
+      .hero-copy .hero-lede {
+        animation-delay: 0.42s;
+      }
+      .hero-copy .actions {
+        animation-delay: 0.56s;
+      }
+
+      /* Scroll reveal */
+      .reveal {
+        opacity: 0;
+        transform: translateY(24px);
+        transition:
+          opacity 0.7s cubic-bezier(0.22, 1, 0.36, 1),
+          transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+        will-change: opacity, transform;
+      }
+
+      .reveal.is-visible {
+        opacity: 1;
+        transform: translateY(0);
+      }
+
+      /* Smooth interactive transitions */
+      .button {
+        transition:
+          transform 0.2s ease,
+          box-shadow 0.2s ease,
+          background 0.2s ease;
+      }
+
+      .button.primary:hover {
+        box-shadow: 0 12px 28px rgba(176, 138, 68, 0.35);
+      }
+
+      .nav-links a {
+        transition: color 0.2s ease;
+      }
+
+      .service-card,
+      .package-card,
+      .engagement article,
+      .metric,
+      .step {
+        transition:
+          transform 0.25s cubic-bezier(0.22, 1, 0.36, 1),
+          box-shadow 0.25s ease,
+          border-color 0.25s ease;
+      }
+
+      .service-card:hover,
+      .package-card:hover,
+      .engagement article:hover {
+        transform: translateY(-4px);
+        box-shadow: 0 16px 36px rgba(10, 26, 47, 0.12);
+        border-color: rgba(17, 69, 107, 0.4);
+      }
+
+      .step:hover {
+        transform: translateX(4px);
+        border-color: rgba(17, 69, 107, 0.4);
+      }
+
+      .challenge-list li,
+      .target-list li {
+        transition:
+          color 0.2s ease,
+          border-color 0.2s ease,
+          background 0.2s ease;
+      }
+
+      .challenge-list li:hover,
+      .target-list li:hover {
+        color: var(--teal);
+        border-color: rgba(17, 69, 107, 0.4);
+        background: var(--teal-2);
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        .site-header,
+        .hero-copy > * {
+          animation: none;
+        }
+
+        .reveal {
+          opacity: 1;
+          transform: none;
+          transition: none;
+        }
+
+        html {
+          scroll-behavior: auto;
+        }
+      }
     </style>
   </head>
   <body>
@@ -1122,6 +1254,65 @@
         </div>
       </section>
     </main>
+
+    <script>
+      (function () {
+        var reduce = window.matchMedia(
+          "(prefers-reduced-motion: reduce)"
+        ).matches;
+        if (reduce || !("IntersectionObserver" in window)) return;
+
+        // Elements that reveal individually (with stagger inside grids)
+        var groups = [
+          ".section-head",
+          ".statement",
+          ".metric",
+          ".challenge-list li",
+          ".service-card",
+          ".package-card",
+          ".target-list li",
+          ".step",
+          ".engagement article",
+          ".contact-panel"
+        ];
+
+        var seen = new Set();
+        var nodes = [];
+        groups.forEach(function (sel) {
+          document.querySelectorAll(sel).forEach(function (el) {
+            if (seen.has(el)) return;
+            seen.add(el);
+            el.classList.add("reveal");
+            nodes.push(el);
+          });
+        });
+
+        var observer = new IntersectionObserver(
+          function (entries) {
+            entries.forEach(function (entry) {
+              if (!entry.isIntersecting) return;
+              var el = entry.target;
+              // Stagger by position among reveal siblings in the same parent
+              var siblings = Array.prototype.filter.call(
+                el.parentElement.children,
+                function (c) {
+                  return c.classList.contains("reveal");
+                }
+              );
+              var idx = siblings.indexOf(el);
+              el.style.transitionDelay = Math.min(idx, 6) * 0.08 + "s";
+              el.classList.add("is-visible");
+              observer.unobserve(el);
+            });
+          },
+          { threshold: 0.12, rootMargin: "0px 0px -8% 0px" }
+        );
+
+        nodes.forEach(function (el) {
+          observer.observe(el);
+        });
+      })();
+    </script>
 
     <footer>
       <div class="footer-inner">
