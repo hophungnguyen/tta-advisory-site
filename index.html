@@ -1,0 +1,1133 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>TTA Advisory | Finance, Tax, Treasury &amp; Regulatory Advisory</title>
+    <meta
+      name="description"
+      content="TTA Advisory provides finance, tax, treasury and regulatory advisory services for digital asset businesses across APAC."
+    />
+    <style>
+      :root {
+        --ink: #0f1719;
+        --ink-2: #263536;
+        --muted: #687674;
+        --paper: #f7f6f1;
+        --paper-2: #ece8df;
+        --teal: #0e5f5a;
+        --teal-2: #d9efeb;
+        --gold: #b9924a;
+        --gold-2: #efe1c3;
+        --line: rgba(15, 23, 25, 0.14);
+        --white: #ffffff;
+        --shadow: 0 20px 50px rgba(15, 23, 25, 0.16);
+        --nav-height: 72px;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      html {
+        scroll-behavior: smooth;
+      }
+
+      body {
+        margin: 0;
+        color: var(--ink);
+        background: var(--paper);
+        font-family:
+          Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont,
+          "Segoe UI", sans-serif;
+        line-height: 1.5;
+      }
+
+      img {
+        display: block;
+        max-width: 100%;
+      }
+
+      a {
+        color: inherit;
+      }
+
+      .site-header {
+        position: sticky;
+        top: 0;
+        z-index: 20;
+        min-height: var(--nav-height);
+        border-bottom: 1px solid rgba(255, 255, 255, 0.22);
+        background: rgba(15, 23, 25, 0.88);
+        color: var(--white);
+        backdrop-filter: blur(16px);
+      }
+
+      .nav {
+        width: min(1180px, calc(100% - 40px));
+        min-height: var(--nav-height);
+        margin: 0 auto;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 24px;
+      }
+
+      .brand {
+        display: inline-flex;
+        align-items: center;
+        gap: 12px;
+        text-decoration: none;
+        font-weight: 760;
+        letter-spacing: 0;
+      }
+
+      .brand-mark {
+        width: 38px;
+        height: 38px;
+        display: grid;
+        place-items: center;
+        border: 1px solid rgba(255, 255, 255, 0.42);
+        background: rgba(255, 255, 255, 0.08);
+        color: var(--gold-2);
+        font-size: 13px;
+      }
+
+      .nav-links {
+        display: flex;
+        align-items: center;
+        gap: 22px;
+        color: rgba(255, 255, 255, 0.82);
+        font-size: 14px;
+      }
+
+      .nav-links a {
+        text-decoration: none;
+      }
+
+      .nav-links a:hover {
+        color: var(--white);
+      }
+
+      .hero {
+        position: relative;
+        min-height: clamp(560px, 78vh, 760px);
+        overflow: hidden;
+        color: var(--white);
+        background:
+          linear-gradient(
+            90deg,
+            rgba(8, 16, 17, 0.88) 0%,
+            rgba(8, 16, 17, 0.72) 37%,
+            rgba(8, 16, 17, 0.24) 68%,
+            rgba(8, 16, 17, 0.36) 100%
+          ),
+          url("assets/tta-advisory-hero.png") center / cover no-repeat;
+      }
+
+      .hero-inner {
+        width: min(1180px, calc(100% - 40px));
+        min-height: inherit;
+        margin: 0 auto;
+        display: grid;
+        align-items: center;
+        padding: 58px 0 86px;
+      }
+
+      .hero-copy {
+        max-width: 720px;
+      }
+
+      .eyebrow {
+        display: inline-flex;
+        align-items: center;
+        gap: 10px;
+        margin: 0 0 18px;
+        color: var(--teal-2);
+        font-size: 13px;
+        font-weight: 720;
+        letter-spacing: 0.12em;
+        text-transform: uppercase;
+      }
+
+      .eyebrow::before {
+        content: "";
+        width: 36px;
+        height: 1px;
+        background: var(--gold);
+      }
+
+      h1,
+      h2,
+      h3,
+      p {
+        margin-top: 0;
+      }
+
+      h1 {
+        max-width: 680px;
+        margin-bottom: 20px;
+        font-size: clamp(50px, 8vw, 96px);
+        line-height: 0.95;
+        letter-spacing: 0;
+      }
+
+      .hero-lede {
+        max-width: 660px;
+        margin-bottom: 30px;
+        color: rgba(255, 255, 255, 0.88);
+        font-size: clamp(18px, 2.2vw, 24px);
+      }
+
+      .actions {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px;
+      }
+
+      .button {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        min-height: 46px;
+        padding: 0 18px;
+        border: 1px solid rgba(255, 255, 255, 0.28);
+        background: rgba(255, 255, 255, 0.08);
+        color: var(--white);
+        text-decoration: none;
+        font-weight: 720;
+      }
+
+      .button.primary {
+        border-color: var(--gold);
+        background: var(--gold);
+        color: #111715;
+      }
+
+      .button:hover {
+        transform: translateY(-1px);
+      }
+
+      .section {
+        padding: 80px 0;
+      }
+
+      .section.alt {
+        background: var(--white);
+      }
+
+      .wrap {
+        width: min(1180px, calc(100% - 40px));
+        margin: 0 auto;
+      }
+
+      .intro-band {
+        margin-top: -44px;
+        position: relative;
+        z-index: 2;
+      }
+
+      .metrics {
+        display: grid;
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        border: 1px solid var(--line);
+        background: var(--white);
+        box-shadow: var(--shadow);
+      }
+
+      .metric {
+        min-height: 124px;
+        padding: 26px;
+        border-right: 1px solid var(--line);
+      }
+
+      .metric:last-child {
+        border-right: 0;
+      }
+
+      .metric strong {
+        display: block;
+        margin-bottom: 8px;
+        color: var(--teal);
+        font-size: clamp(26px, 4vw, 42px);
+        line-height: 1;
+      }
+
+      .metric span {
+        color: var(--muted);
+        font-size: 14px;
+      }
+
+      .section-head {
+        display: grid;
+        grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+        gap: 54px;
+        align-items: end;
+        margin-bottom: 42px;
+      }
+
+      .section-kicker {
+        margin-bottom: 12px;
+        color: var(--gold);
+        font-size: 13px;
+        font-weight: 760;
+        letter-spacing: 0.12em;
+        text-transform: uppercase;
+      }
+
+      h2 {
+        margin-bottom: 0;
+        font-size: clamp(34px, 5vw, 58px);
+        line-height: 1.02;
+        letter-spacing: 0;
+      }
+
+      .section-head p {
+        margin-bottom: 0;
+        color: var(--muted);
+        font-size: 18px;
+      }
+
+      .split {
+        display: grid;
+        grid-template-columns: minmax(0, 0.92fr) minmax(0, 1.08fr);
+        gap: 42px;
+        align-items: start;
+      }
+
+      .statement {
+        padding: 32px;
+        border-left: 5px solid var(--teal);
+        background: var(--teal-2);
+      }
+
+      .statement p:last-child {
+        margin-bottom: 0;
+      }
+
+      .challenge-list,
+      .service-list,
+      .target-list {
+        display: grid;
+        gap: 12px;
+        margin: 0;
+        padding: 0;
+        list-style: none;
+      }
+
+      .challenge-list {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+      .challenge-list li,
+      .service-card,
+      .package-card,
+      .target-list li {
+        border: 1px solid var(--line);
+        border-radius: 8px;
+        background: var(--white);
+      }
+
+      .challenge-list li,
+      .target-list li {
+        padding: 16px 18px;
+        color: var(--ink-2);
+      }
+
+      .service-grid {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 18px;
+      }
+
+      .service-card {
+        padding: 26px;
+      }
+
+      .service-card h3,
+      .package-card h3 {
+        margin-bottom: 14px;
+        font-size: 21px;
+        line-height: 1.2;
+      }
+
+      .service-card ul,
+      .package-card ul {
+        display: grid;
+        gap: 8px;
+        margin: 0;
+        padding: 0;
+        color: var(--muted);
+        list-style: none;
+      }
+
+      .service-card li,
+      .package-card li {
+        position: relative;
+        padding-left: 18px;
+      }
+
+      .service-card li::before,
+      .package-card li::before {
+        content: "";
+        position: absolute;
+        left: 0;
+        top: 0.72em;
+        width: 6px;
+        height: 6px;
+        background: var(--gold);
+      }
+
+      .package-grid {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 18px;
+      }
+
+      .package-card {
+        display: grid;
+        gap: 18px;
+        padding: 24px;
+      }
+
+      .package-top {
+        display: flex;
+        gap: 16px;
+        align-items: flex-start;
+        justify-content: space-between;
+      }
+
+      .package-label {
+        min-width: 42px;
+        min-height: 42px;
+        display: grid;
+        place-items: center;
+        border: 1px solid var(--line);
+        background: var(--paper);
+        color: var(--teal);
+        font-weight: 780;
+      }
+
+      .fee {
+        align-self: start;
+        padding: 8px 10px;
+        border: 1px solid rgba(185, 146, 74, 0.34);
+        background: var(--gold-2);
+        color: #55411d;
+        font-size: 13px;
+        font-weight: 740;
+        white-space: nowrap;
+      }
+
+      .clients-approach {
+        display: grid;
+        grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+        gap: 38px;
+      }
+
+      .target-list {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+      .approach {
+        display: grid;
+        gap: 10px;
+        counter-reset: steps;
+      }
+
+      .step {
+        display: grid;
+        grid-template-columns: 46px 1fr;
+        gap: 16px;
+        align-items: center;
+        padding: 18px;
+        border: 1px solid var(--line);
+        background: var(--white);
+      }
+
+      .step::before {
+        counter-increment: steps;
+        content: counter(steps, decimal-leading-zero);
+        width: 46px;
+        height: 46px;
+        display: grid;
+        place-items: center;
+        background: var(--ink);
+        color: var(--gold-2);
+        font-weight: 760;
+      }
+
+      .engagement {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 18px;
+      }
+
+      .engagement article {
+        padding: 28px;
+        border: 1px solid var(--line);
+        border-radius: 8px;
+        background: var(--paper);
+      }
+
+      .engagement h3 {
+        margin-bottom: 10px;
+      }
+
+      .engagement p {
+        margin-bottom: 0;
+        color: var(--muted);
+      }
+
+      .contact {
+        color: var(--white);
+        background:
+          linear-gradient(90deg, rgba(15, 23, 25, 0.94), rgba(15, 23, 25, 0.78)),
+          url("assets/tta-advisory-hero.png") center / cover no-repeat;
+      }
+
+      .contact-grid {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) minmax(320px, 0.72fr);
+        gap: 54px;
+        align-items: center;
+      }
+
+      .contact h2 {
+        color: var(--white);
+      }
+
+      .contact p {
+        color: rgba(255, 255, 255, 0.76);
+        font-size: 18px;
+      }
+
+      .contact-panel {
+        padding: 28px;
+        border: 1px solid rgba(255, 255, 255, 0.24);
+        border-radius: 8px;
+        background: rgba(255, 255, 255, 0.08);
+      }
+
+      .contact-row {
+        display: flex;
+        justify-content: space-between;
+        gap: 20px;
+        padding: 16px 0;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.16);
+      }
+
+      .contact-row:last-child {
+        border-bottom: 0;
+      }
+
+      .contact-row span:first-child {
+        color: rgba(255, 255, 255, 0.62);
+      }
+
+      .contact-row span:last-child {
+        text-align: right;
+        font-weight: 700;
+      }
+
+      footer {
+        padding: 24px 0;
+        border-top: 1px solid rgba(255, 255, 255, 0.12);
+        background: var(--ink);
+        color: rgba(255, 255, 255, 0.68);
+        font-size: 13px;
+      }
+
+      .footer-inner {
+        width: min(1180px, calc(100% - 40px));
+        margin: 0 auto;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 18px;
+      }
+
+      @media (max-width: 920px) {
+        .nav {
+          width: min(100% - 28px, 1180px);
+        }
+
+        .nav-links {
+          gap: 14px;
+          font-size: 13px;
+        }
+
+        .hero {
+          min-height: 620px;
+          background-position: 58% center;
+        }
+
+        .hero-inner,
+        .wrap,
+        .footer-inner {
+          width: min(100% - 28px, 1180px);
+        }
+
+        .metrics,
+        .service-grid,
+        .package-grid,
+        .section-head,
+        .split,
+        .clients-approach,
+        .contact-grid {
+          grid-template-columns: 1fr;
+        }
+
+        .metrics {
+          box-shadow: 0 14px 34px rgba(15, 23, 25, 0.12);
+        }
+
+        .metric {
+          border-right: 0;
+          border-bottom: 1px solid var(--line);
+        }
+
+        .metric:last-child {
+          border-bottom: 0;
+        }
+      }
+
+      @media (max-width: 700px) {
+        :root {
+          --nav-height: 64px;
+        }
+
+        .site-header {
+          position: static;
+        }
+
+        .brand-mark {
+          width: 34px;
+          height: 34px;
+        }
+
+        .nav-links {
+          display: none;
+        }
+
+        .hero {
+          min-height: 560px;
+          background-position: 64% center;
+        }
+
+        .hero-inner {
+          padding: 42px 0 76px;
+        }
+
+        h1 {
+          font-size: clamp(46px, 15vw, 72px);
+        }
+
+        .hero-lede {
+          font-size: 17px;
+        }
+
+        .section {
+          padding: 58px 0;
+        }
+
+        .intro-band {
+          margin-top: -34px;
+        }
+
+        .challenge-list,
+        .target-list,
+        .engagement {
+          grid-template-columns: 1fr;
+        }
+
+        .package-top {
+          display: grid;
+          gap: 12px;
+        }
+
+        .fee {
+          justify-self: start;
+          white-space: normal;
+        }
+
+        .contact-row {
+          display: grid;
+          gap: 4px;
+        }
+
+        .contact-row span:last-child {
+          text-align: left;
+        }
+
+        .footer-inner {
+          display: grid;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="nav" aria-label="Primary navigation">
+        <a class="brand" href="#top" aria-label="TTA Advisory home">
+          <span class="brand-mark" aria-hidden="true">TTA</span>
+          <span>TTA Advisory</span>
+        </a>
+        <div class="nav-links">
+          <a href="#services">Services</a>
+          <a href="#packages">Packages</a>
+          <a href="#clients">Clients</a>
+          <a href="#contact">Contact</a>
+        </div>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-inner">
+          <div class="hero-copy">
+            <p class="eyebrow">Digital Asset Advisory Across APAC</p>
+            <h1 id="hero-title">TTA ADVISORY</h1>
+            <p class="hero-lede">
+              Finance, tax, treasury and regulatory advisory for digital asset
+              businesses that need practical, scalable and institution-grade
+              operating foundations.
+            </p>
+            <div class="actions" aria-label="Page shortcuts">
+              <a class="button primary" href="#packages">View service packages</a>
+              <a class="button" href="#services">Explore advisory services</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="intro-band" aria-label="Company highlights">
+        <div class="wrap">
+          <div class="metrics">
+            <div class="metric">
+              <strong>APAC</strong>
+              <span>Support for exchanges, custodians, founders and finance teams</span>
+            </div>
+            <div class="metric">
+              <strong>Web3</strong>
+              <span>Purpose-built advisory for digital asset operating models</span>
+            </div>
+            <div class="metric">
+              <strong>CFO</strong>
+              <span>Fractional leadership, reporting, forecasting and controls</span>
+            </div>
+            <div class="metric">
+              <strong>IFRS</strong>
+              <span>Crypto accounting, audit support and position papers</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="about-title">
+        <div class="wrap">
+          <div class="section-head">
+            <div>
+              <p class="section-kicker">About</p>
+              <h2 id="about-title">Traditional finance discipline for digital asset growth.</h2>
+            </div>
+            <p>
+              TTA Advisory is a boutique advisory firm specializing in finance,
+              accounting, treasury, tax and regulatory advisory services for
+              digital asset businesses.
+            </p>
+          </div>
+
+          <div class="split">
+            <div class="statement">
+              <p>
+                We support founders, finance teams, treasury teams, exchanges,
+                custodians, blockchain gaming companies, foundations and Web3
+                infrastructure providers across APAC.
+              </p>
+              <p>
+                Our mission is to bridge traditional finance disciplines with
+                the rapidly evolving digital asset ecosystem.
+              </p>
+            </div>
+
+            <ul class="challenge-list" aria-label="Digital asset business challenges">
+              <li>Crypto accounting under IFRS</li>
+              <li>Digital asset treasury management</li>
+              <li>Custodian integration</li>
+              <li>Banking onboarding</li>
+              <li>Multi-signature wallet governance</li>
+              <li>Regulatory compliance</li>
+              <li>Cross-border tax structures</li>
+              <li>Investor and board reporting</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="section alt" id="services" aria-labelledby="services-title">
+        <div class="wrap">
+          <div class="section-head">
+            <div>
+              <p class="section-kicker">Core Services</p>
+              <h2 id="services-title">Advisory coverage from setup to scale.</h2>
+            </div>
+            <p>
+              Hands-on industry experience paired with technical finance
+              expertise for operating teams, boards and investors.
+            </p>
+          </div>
+
+          <div class="service-grid">
+            <article class="service-card">
+              <h3>Finance &amp; Accounting Advisory</h3>
+              <ul class="service-list">
+                <li>IFRS advisory</li>
+                <li>Crypto accounting policies</li>
+                <li>IAS 38 assessments</li>
+                <li>Group reporting</li>
+                <li>Audit support</li>
+                <li>Financial controls</li>
+              </ul>
+            </article>
+
+            <article class="service-card">
+              <h3>Treasury &amp; Digital Asset Advisory</h3>
+              <ul class="service-list">
+                <li>Treasury governance</li>
+                <li>Wallet architecture</li>
+                <li>Custodian onboarding</li>
+                <li>Treasury reporting</li>
+                <li>Multi-signature frameworks</li>
+                <li>Asset segregation controls</li>
+              </ul>
+            </article>
+
+            <article class="service-card">
+              <h3>Tax &amp; Regulatory Advisory</h3>
+              <ul class="service-list">
+                <li>Singapore tax</li>
+                <li>Vietnam tax</li>
+                <li>Cross-border tax structures</li>
+                <li>Transfer pricing</li>
+                <li>Crypto tax considerations</li>
+              </ul>
+            </article>
+
+            <article class="service-card">
+              <h3>Banking &amp; Custodian Solutions</h3>
+              <ul class="service-list">
+                <li>Bank readiness assessments</li>
+                <li>KYB package preparation</li>
+                <li>Banking introductions</li>
+                <li>Custodian selection</li>
+                <li>Custodian onboarding support</li>
+              </ul>
+            </article>
+
+            <article class="service-card">
+              <h3>Fractional CFO Services</h3>
+              <ul class="service-list">
+                <li>Budgeting</li>
+                <li>Forecasting</li>
+                <li>Cash flow management</li>
+                <li>Board reporting</li>
+                <li>Investor reporting</li>
+                <li>Finance team leadership</li>
+              </ul>
+            </article>
+
+            <article class="service-card">
+              <h3>Corporate Finance &amp; M&amp;A</h3>
+              <ul class="service-list">
+                <li>Valuation</li>
+                <li>Financial modelling</li>
+                <li>Due diligence</li>
+                <li>Fundraising support</li>
+                <li>M&amp;A advisory</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="packages" aria-labelledby="packages-title">
+        <div class="wrap">
+          <div class="section-head">
+            <div>
+              <p class="section-kicker">Service Packages</p>
+              <h2 id="packages-title">Clear engagement paths for high-stakes work.</h2>
+            </div>
+            <p>
+              Packages can be scoped as setup projects, transformation
+              initiatives, licensing readiness work or monthly advisory retainers.
+            </p>
+          </div>
+
+          <div class="package-grid">
+            <article class="package-card">
+              <div class="package-top">
+                <span class="package-label">A</span>
+                <div>
+                  <h3>Digital Asset Launch &amp; Setup</h3>
+                  <span class="fee">USD 3,000-8,000</span>
+                </div>
+              </div>
+              <ul>
+                <li>Xero / QuickBooks and ApprovalMax setup</li>
+                <li>Chart of Accounts and finance process design</li>
+                <li>Accounting policy and treasury structure</li>
+                <li>Wallet inventory register and tax structure review</li>
+              </ul>
+            </article>
+
+            <article class="package-card">
+              <div class="package-top">
+                <span class="package-label">B</span>
+                <div>
+                  <h3>Treasury &amp; Custody Setup</h3>
+                  <span class="fee">USD 5,000-15,000</span>
+                </div>
+              </div>
+              <ul>
+                <li>Treasury policy and banking readiness package</li>
+                <li>KYB documentation and custodian assessment</li>
+                <li>Custodian onboarding and wallet governance</li>
+                <li>Fund flow mapping</li>
+              </ul>
+            </article>
+
+            <article class="package-card">
+              <div class="package-top">
+                <span class="package-label">C</span>
+                <div>
+                  <h3>Multisig Governance Framework</h3>
+                  <span class="fee">USD 3,000-10,000</span>
+                </div>
+              </div>
+              <ul>
+                <li>Multisig design and signatory framework</li>
+                <li>Treasury controls and SOP documentation</li>
+                <li>Team training</li>
+              </ul>
+            </article>
+
+            <article class="package-card">
+              <div class="package-top">
+                <span class="package-label">D</span>
+                <div>
+                  <h3>Finance Operations Support</h3>
+                  <span class="fee">USD 1,500-6,000 / month</span>
+                </div>
+              </div>
+              <ul>
+                <li>Reporting review and accounting oversight</li>
+                <li>Reconciliation and audit support</li>
+                <li>Finance process improvement</li>
+              </ul>
+            </article>
+
+            <article class="package-card">
+              <div class="package-top">
+                <span class="package-label">E</span>
+                <div>
+                  <h3>Fractional CFO</h3>
+                  <span class="fee">USD 4,000-12,000 / month</span>
+                </div>
+              </div>
+              <ul>
+                <li>Budgeting, forecasting and board reporting</li>
+                <li>Treasury oversight and investor reporting</li>
+                <li>Audit management</li>
+              </ul>
+            </article>
+
+            <article class="package-card">
+              <div class="package-top">
+                <span class="package-label">F</span>
+                <div>
+                  <h3>Crypto Accounting &amp; IFRS Advisory</h3>
+                  <span class="fee">USD 5,000-25,000</span>
+                </div>
+              </div>
+              <ul>
+                <li>IAS 38 assessments and revenue recognition</li>
+                <li>Treasury accounting</li>
+                <li>Accounting position papers and audit support</li>
+              </ul>
+            </article>
+
+            <article class="package-card">
+              <div class="package-top">
+                <span class="package-label">G</span>
+                <div>
+                  <h3>Tax &amp; Regulatory Advisory</h3>
+                  <span class="fee">USD 3,000-20,000</span>
+                </div>
+              </div>
+              <ul>
+                <li>Tax reviews and tax structuring</li>
+                <li>Cross-border transactions</li>
+                <li>Transfer pricing and regulatory assessments</li>
+              </ul>
+            </article>
+
+            <article class="package-card">
+              <div class="package-top">
+                <span class="package-label">H</span>
+                <div>
+                  <h3>Licensing Readiness</h3>
+                  <span class="fee">USD 10,000-50,000+</span>
+                </div>
+              </div>
+              <ul>
+                <li>MAS, VARA and Hong Kong VASP readiness</li>
+                <li>Gap assessments</li>
+                <li>Regulatory project coordination</li>
+              </ul>
+            </article>
+
+            <article class="package-card">
+              <div class="package-top">
+                <span class="package-label">I</span>
+                <div>
+                  <h3>Treasury Transformation</h3>
+                  <span class="fee">USD 15,000-75,000</span>
+                </div>
+              </div>
+              <ul>
+                <li>Treasury maturity assessment and custody review</li>
+                <li>Process redesign and internal controls</li>
+                <li>Reporting automation</li>
+              </ul>
+            </article>
+
+            <article class="package-card">
+              <div class="package-top">
+                <span class="package-label">J</span>
+                <div>
+                  <h3>Corporate Finance &amp; M&amp;A</h3>
+                  <span class="fee">Project + success fee</span>
+                </div>
+              </div>
+              <ul>
+                <li>Financial modelling and valuation</li>
+                <li>Due diligence</li>
+                <li>Fundraising support</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section alt" id="clients" aria-labelledby="clients-title">
+        <div class="wrap">
+          <div class="section-head">
+            <div>
+              <p class="section-kicker">Clients &amp; Approach</p>
+              <h2 id="clients-title">Built for founders, finance teams and treasury operators.</h2>
+            </div>
+            <p>
+              TTA Advisory supports both project-based and retainer-based
+              engagements, from readiness assessments to ongoing finance oversight.
+            </p>
+          </div>
+
+          <div class="clients-approach">
+            <ul class="target-list" aria-label="Target clients">
+              <li>Crypto Exchanges</li>
+              <li>Custodians</li>
+              <li>Blockchain Gaming Companies</li>
+              <li>Layer 1 / Layer 2 Projects</li>
+              <li>Foundations</li>
+              <li>DAOs</li>
+              <li>Venture Capital Funds</li>
+              <li>Family Offices</li>
+              <li>Fintech Companies</li>
+              <li>Technology Startups</li>
+            </ul>
+
+            <div class="approach" aria-label="Advisory approach">
+              <div class="step">Discover</div>
+              <div class="step">Assess</div>
+              <div class="step">Design</div>
+              <div class="step">Implement</div>
+              <div class="step">Train</div>
+              <div class="step">Support</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="engagement-title">
+        <div class="wrap">
+          <div class="section-head">
+            <div>
+              <p class="section-kicker">Engagement Model</p>
+              <h2 id="engagement-title">Flexible support for setup and continuity.</h2>
+            </div>
+            <p>
+              The objective is to build scalable and institution-ready finance
+              and treasury functions for digital asset businesses.
+            </p>
+          </div>
+
+          <div class="engagement">
+            <article>
+              <h3>Project-Based Engagements</h3>
+              <p>
+                For setup, assessments, licensing and transformation initiatives
+                with clear scope, milestones and deliverables.
+              </p>
+            </article>
+            <article>
+              <h3>Retainer-Based Engagements</h3>
+              <p>
+                For Fractional CFO, finance oversight and ongoing advisory
+                support as the business scales.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section contact" id="contact" aria-labelledby="contact-title">
+        <div class="wrap contact-grid">
+          <div>
+            <p class="section-kicker">Contact</p>
+            <h2 id="contact-title">TTA Advisory Company Limited</h2>
+            <p>
+              Finance, tax, treasury and regulatory advisory for digital asset
+              businesses. Contact channels can be finalized once the preferred
+              email, website and LinkedIn profile are confirmed.
+            </p>
+            <div class="actions">
+              <a class="button primary" href="#packages">Review packages</a>
+            </div>
+          </div>
+          <div class="contact-panel" aria-label="Contact details">
+            <div class="contact-row">
+              <span>Email</span>
+              <span>To be confirmed</span>
+            </div>
+            <div class="contact-row">
+              <span>Website</span>
+              <span>To be confirmed</span>
+            </div>
+            <div class="contact-row">
+              <span>LinkedIn</span>
+              <span>To be confirmed</span>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="footer-inner">
+        <span>Version 1.0</span>
+        <span>Confidential and Proprietary</span>
+      </div>
+    </footer>
+  </body>
+</html>
